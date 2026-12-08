@@ -19,15 +19,26 @@ Beyond the numerical analysis, I investigated the engineering implications of th
 This project demonstrates my ability to apply fundamental thermodynamic principles to a real-world automotive engineering problem, perform quantitative system-level analysis, evaluate engineering trade-offs, and translate analytical results into practical design recommendations.
 
 
+
 ## R-1234yf Thermodynamic State Table
 
-| State | Description | Pressure (bar abs) | Temperature (°C) | Phase | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) | Quality |
+| State | Description | P (bar abs) | T (°C) | Phase | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | x |
 | :---: | :--- | ---: | ---: | :--- | ---: | ---: | ---: | ---: |
-| 1 | Compressor inlet | 3.73 | 5 | Saturated vapor | 366.520 | 1.5987 | 0.0482 | 1 |
-| 2s | Isentropic compressor outlet | 13.02 | 50 | Saturated liquid-vapor mixture | 388.588 | 1.5987 | — | 0.972 |
-| 2 | Actual compressor outlet | 13.02 | >50 | Superheated vapor | 395.943 | — | — | N/A |
-| 3 | Condenser outlet | 13.02 | 50 | Saturated liquid | 269.850 | — | — | 0 |
-| 4 | Expansion valve outlet | 3.73 | 5 | Saturated liquid-vapor mixture | 269.850 | — | — | 0.396 |
+| 1 | Compressor inlet | 3.73 | 5 | Sat. vapor | 366.520 | 1.5987 | 0.0482 | 1 |
+| 2s | Isentropic discharge | 13.02 | 50 | Two-phase | 388.588 | 1.5987 | — | 0.972 |
+| 2 | Actual discharge | 13.02 | >50 | Superheated vapor | 395.943 | — | — | N/A |
+| 3 | Condenser outlet | 13.02 | 50 | Sat. liquid | 269.850 | — | — | 0 |
+| 4 | Expansion valve outlet | 3.73 | 5 | Two-phase | 269.850 | — | — | 0.396 |
+
+**Nomenclature:**
+- P — Absolute pressure
+- T — Temperature
+- h — Specific enthalpy
+- s — Specific entropy
+- v — Specific volume
+- x — Vapor quality
+
+*Uncalculated properties are indicated by a dash (—).*
 
 
 ## System Performance Comparison: R-134a vs. R-1234yf
