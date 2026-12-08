@@ -250,7 +250,8 @@ Furthermore, the environmental advantages of R-1234yf must be considered alongsi
 
 ---
 
+
+
 ## Handwritten Calculations
 
-
-![Calculations](/assets/images/IMG_6292.jpg)
+![Calculations]({{ '/assets/images/IMG_6292.jpg' | relative_url }})
