@@ -22,3 +22,25 @@ The objective of this project is to develop a structurally efficient truss bridg
 To accomplish this objective, several truss configurations will be evaluated using static equilibrium and member-force analysis. The most promising configurations will then be optimized by varying their geometry, material, and cross-sectional dimensions. Normal stress and vertical deflection calculations will be performed to evaluate each design, with the self-weight of the truss members incorporated into the structural analysis. The results of successive design iterations will be compared to determine the most efficient configuration within the scope of the analytical model.
 
 
+### 2.1 Design Requirements
+
+The following design requirements and constraints were established for the pedestrian bridge:
+
+| Design Parameter | Requirement |
+| :--- | :--- |
+| Bridge Span | 12 m |
+| Bridge Height | 2–3 m |
+| Bridge Width | 2 m |
+| Total Distributed Pedestrian Load | 30 kN |
+| Minimum Factor of Safety | 2.0 |
+| Maximum Vertical Deflection | 25 mm |
+| Support Conditions | Pin and roller |
+| Structural Configuration | Planar, pin-jointed truss |
+| Member Geometry | Straight members |
+| Structural Rigidity | Required |
+| Structural Symmetry | Required |
+| Self-Weight | Included in final analysis |
+| Design Objective | Minimize total structural mass |
+
+
+
