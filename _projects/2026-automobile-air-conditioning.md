@@ -18,3 +18,29 @@ Beyond the numerical analysis, I investigated the engineering implications of th
 
 This project demonstrates my ability to apply fundamental thermodynamic principles to a real-world automotive engineering problem, perform quantitative system-level analysis, evaluate engineering trade-offs, and translate analytical results into practical design recommendations.
 
+
+## R-1234yf Thermodynamic State Table
+
+| State | Description | Pressure (bar abs) | Temperature (°C) | Phase | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) | Quality |
+| :---: | :--- | ---: | ---: | :--- | ---: | ---: | ---: | ---: |
+| 1 | Compressor inlet | 3.73 | 5 | Saturated vapor | 366.520 | 1.5987 | 0.0482 | 1 |
+| 2s | Isentropic compressor outlet | 13.02 | 50 | Saturated liquid-vapor mixture | 388.588 | 1.5987 | — | 0.972 |
+| 2 | Actual compressor outlet | 13.02 | >50 | Superheated vapor | 395.943 | — | — | N/A |
+| 3 | Condenser outlet | 13.02 | 50 | Saturated liquid | 269.850 | — | — | 0 |
+| 4 | Expansion valve outlet | 3.73 | 5 | Saturated liquid-vapor mixture | 269.850 | — | — | 0.396 |
+
+
+## System Performance Comparison: R-134a vs. R-1234yf
+
+| Performance Quantity | Unit | R-134a (Baseline) | R-1234yf (Redesigned) |
+| :--- | :---: | ---: | ---: |
+| Evaporator pressure | bar abs | 3.626 | 3.73 |
+| Condenser pressure | bar abs | 13.189 | 13.02 |
+| Refrigeration effect | kJ/kg | 129.20 | 96.67 |
+| Refrigerant mass flow rate | kg/s | 0.05031 | 0.06724 |
+| Compressor discharge enthalpy | kJ/kg | 286.22 | 395.943 |
+| Compressor power | kW | 1.79 | 1.9784 |
+| Cooling coefficient of performance (COP) | Dimensionless | 3.63 | 3.2855 |
+| Condenser heat rejection | kW | 8.29 | 8.4784 |
+| Compressor inlet volumetric flow rate | m³/h | 10.19 | 11.67579 |
+| Compressor pressure ratio | Dimensionless | 3.64 | 3.491 |
