@@ -253,6 +253,4 @@ Furthermore, the environmental advantages of R-1234yf must be considered alongsi
 ## Handwritten Calculations
 
 
-<p align="center">
-  <img src="/assets/images/IMG_6292.jpg" width="800" alt="Handwritten thermodynamic analysis and refrigerant conversion calculations">
-</p>
+![Calculations](/assets/images/IMG_6292.jpg)
