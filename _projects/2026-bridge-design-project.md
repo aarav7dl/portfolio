@@ -6,7 +6,7 @@ technologies:
   - JHU Truss Simulator
   - Statics and Mechanics of Materials
 featured: true
-image: "/assets/images/Screenshot%202026-12-09%20102130.webp"
+image: "/assets/images/Screenshot%202026-12-09%20102130.png"
 imagealt: Four-panel Pratt truss with internal member forces under pedestrian loading and self-weight
 ---
 
@@ -187,7 +187,7 @@ The first configuration investigated was a six-panel Pratt truss with a span of 
 | Diagonal Member Length | 2.828 m |
 | Diagonal Angle | 45° |
 
-![Initial Pratt truss geometry and equivalent pedestrian joint loads.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20083924.webp)
+![Initial Pratt truss geometry and equivalent pedestrian joint loads.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20083924.png)
 
 *Initial Pratt truss geometry and equivalent pedestrian joint loads.*
 
@@ -239,7 +239,7 @@ Therefore, member 3–5 experiences compression, while member 5–7 experiences 
 
 The remaining member forces were determined using the truss simulator, which applies the same equilibrium equations to every joint.
 
-![Handwritten loading calculations, support reactions, representative joint analysis, and virtual-load sketch for the Pratt truss.]({{ site.baseurl }}/assets/images/IMG_6301.webp)
+![Handwritten loading calculations, support reactions, representative joint analysis, and virtual-load sketch for the Pratt truss.]({{ site.baseurl }}/assets/images/IMG_6301.JPG)
 
 *Handwritten loading calculations, support reactions, representative joint analysis, and virtual-load sketch for the Pratt truss.*
 
@@ -247,7 +247,7 @@ The remaining member forces were determined using the truss simulator, which app
 
 ##### Member Force Distribution
 
-![Pratt truss member-force distribution under pedestrian loading.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20083954.webp)
+![Pratt truss member-force distribution under pedestrian loading.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20083954.png)
 
 *Pratt truss member-force distribution under pedestrian loading.*
 
@@ -492,7 +492,7 @@ The resulting joint loads are:
 | 11 | 2.500 | 0.021955 | 2.521955 |
 | **Total** | **15.000** | **0.343748** | **15.343748** |
 
-![Updated Pratt truss joint loads including member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20092810.webp)
+![Updated Pratt truss joint loads including member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20092810.png)
 
 *Updated Pratt truss joint loads including member self-weight.*
 
@@ -504,7 +504,7 @@ The structural analysis was repeated using the combined pedestrian loads and mem
 
 ##### Updated Stress and Factor of Safety Analysis
 
-![Pratt truss member-force distribution including pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20092816.webp)
+![Pratt truss member-force distribution including pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20092816.png)
 
 *Pratt truss member-force distribution including pedestrian loading and member self-weight.*
 
@@ -607,11 +607,11 @@ Unlike the Pratt configuration, the Warren truss utilizes repeating triangular s
 | Diagonal Member Length | 2.236 m |
 | Diagonal Angle | 63.435° |
 
-![Initial Warren truss geometry and equivalent pedestrian joint loads.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20091251.webp)
+![Initial Warren truss geometry and equivalent pedestrian joint loads.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20091251.png)
 
 *Initial Warren truss geometry and equivalent pedestrian joint loads.*
 
-![Handwritten external and virtual-load free-body diagrams for the Warren truss.]({{ site.baseurl }}/assets/images/IMG_6303.webp)
+![Handwritten external and virtual-load free-body diagrams for the Warren truss.]({{ site.baseurl }}/assets/images/IMG_6303.JPG)
 
 *Handwritten external and virtual-load free-body diagrams for the Warren truss.*
 
@@ -651,7 +651,7 @@ The remaining member forces were determined using the truss simulator.
 
 ##### Member Force Distribution
 
-![Warren truss member-force distribution under pedestrian loading.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20091257.webp)
+![Warren truss member-force distribution under pedestrian loading.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20091257.png)
 
 *Warren truss member-force distribution under pedestrian loading.*
 
@@ -707,7 +707,7 @@ The vertical deflection of the Warren truss was determined using the same unit-l
 
 A downward virtual unit load was applied at the center bottom joint (node 3), and the resulting virtual member-force coefficients were determined from equilibrium.
 
-![Warren truss virtual-load analysis at the center bottom joint (node 3).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20100601.webp)
+![Warren truss virtual-load analysis at the center bottom joint (node 3).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20100601.png)
 
 *Warren truss virtual-load analysis at the center bottom joint (node 3).*
 
@@ -807,7 +807,7 @@ The updated joint loads are:
 | 12 | 0.000 | 0.023683 | 0.023683 |
 | **Total** | **15.000** | **0.357376** | **15.357376** |
 
-![Updated Warren truss joint loads including member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20100823.webp)
+![Updated Warren truss joint loads including member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20100823.png)
 
 *Updated Warren truss joint loads including member self-weight.*
 
@@ -821,7 +821,7 @@ The structural analysis was repeated using the updated joint loads.
 
 ##### Updated Stress and Factor of Safety Analysis
 
-![Warren truss member-force distribution including pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20100827.webp)
+![Warren truss member-force distribution including pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20100827.png)
 
 *Warren truss member-force distribution including pedestrian loading and member self-weight.*
 
@@ -1126,7 +1126,7 @@ The vertical displacement was determined using the unit-load method.
 
 **δ = Σ(Fᵢ × nᵢ × Lᵢ) / (AE)**
 
-![Six-panel, 3 m high Pratt truss with a virtual unit load at the center bottom joint (node 9).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20101706.webp)
+![Six-panel, 3 m high Pratt truss with a virtual unit load at the center bottom joint (node 9).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20101706.png)
 
 *Six-panel, 3 m high Pratt truss with a virtual unit load at the center bottom joint (node 9).*
 
@@ -1207,7 +1207,7 @@ Since the distributed pedestrian load acting on one longitudinal truss remains 1
 
 The same pin and roller support conditions were maintained for all three configurations.
 
-![Handwritten free-body diagrams of the six-panel, four-panel, and eight-panel Pratt trusses at a height of 3 m under pedestrian loading.]({{ site.baseurl }}/assets/images/IMG_6302.webp)
+![Handwritten free-body diagrams of the six-panel, four-panel, and eight-panel Pratt trusses at a height of 3 m under pedestrian loading.]({{ site.baseurl }}/assets/images/IMG_6302.JPG)
 
 *Handwritten free-body diagrams of the six-panel, four-panel, and eight-panel Pratt trusses at a height of 3 m under pedestrian loading.*
 
@@ -1251,7 +1251,7 @@ The total mass of both longitudinal trusses is:
 
 After accounting for member self-weight, the maximum absolute member force increases to 8.112 kN.
 
-![Four-panel Pratt truss with a height of 3 m under combined pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102130.webp)
+![Four-panel Pratt truss with a height of 3 m under combined pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102130.png)
 
 *Four-panel Pratt truss with a height of 3 m under combined pedestrian loading and member self-weight.*
 
@@ -1311,7 +1311,7 @@ The total mass of both longitudinal trusses is:
 
 After accounting for member self-weight, the maximum absolute member force increases to 7.681 kN.
 
-![Eight-panel Pratt truss with a height of 3 m under combined pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102838.webp)
+![Eight-panel Pratt truss with a height of 3 m under combined pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102838.png)
 
 *Eight-panel Pratt truss with a height of 3 m under combined pedestrian loading and member self-weight.*
 
@@ -1325,7 +1325,7 @@ The minimum factor of safety against yielding is:
 
 **FS(minimum) = 250 / 120.745 = 2.070**
 
-![Eight-panel Pratt truss virtual-load analysis at the center bottom joint (node 4).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102904.webp)
+![Eight-panel Pratt truss virtual-load analysis at the center bottom joint (node 4).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102904.png)
 
 *Eight-panel Pratt truss virtual-load analysis at the center bottom joint (node 4).*
 
@@ -1581,7 +1581,7 @@ Since no external horizontal forces are applied:
 
 **R₀ₓ = 0**
 
-![Handwritten final dimensioned side view and external free-body diagram including pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/IMG_6304.webp)
+![Handwritten final dimensioned side view and external free-body diagram including pedestrian loading and member self-weight.]({{ site.baseurl }}/assets/images/IMG_6304.JPG)
 
 *Handwritten final dimensioned side view and external free-body diagram including pedestrian loading and member self-weight.*
 
@@ -1643,7 +1643,7 @@ The vertical displacements of the final truss were determined using the unit-loa
 
 The virtual-load simulation below applies a downward unit load at the center bottom joint, node 2, with all actual loads removed.
 
-![Final four-panel Pratt truss virtual-load simulation at the center bottom joint (node 2).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102208.webp)
+![Final four-panel Pratt truss virtual-load simulation at the center bottom joint (node 2).]({{ site.baseurl }}/assets/images/Screenshot%202026-12-09%20102208.png)
 
 *Final four-panel Pratt truss virtual-load simulation at the center bottom joint (node 2).*
 
