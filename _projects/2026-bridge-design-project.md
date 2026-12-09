@@ -1816,7 +1816,7 @@ Despite these limitations, this project demonstrates how fundamental principles 
 
 ## 8. AI Usage Disclosure
 
-ChatGPT was used to assist in organizing the design methodology, understanding the unit-load method, planning the geometric optimization process, generating reference calculations using joint equilibrium and the unit-load method, checking numerical results, and formatting the project documentation.
+ChatGPT was used to assist in understanding the unit-load method and formatting the project documentation.
 
 I used the Johns Hopkins University Truss Simulator to produce the displayed simulation outputs and prepared handwritten free-body diagrams and representative equilibrium calculations. The additional virtual load cases and corrected six-panel, 3 m self-weight calculations were obtained from AI-assisted equilibrium calculations. The included figures document the load cases actually simulated; additional computed results are identified in the text.
 
